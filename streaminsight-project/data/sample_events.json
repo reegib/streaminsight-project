@@ -1,0 +1,20 @@
+[
+  {
+    "event_id": "E000001",
+    "user_id": "U001",
+    "username": "anna_22",
+    "country": "Italy",
+    "subscription_type": "premium",
+    "movie_id": "M001",
+    "movie_title": "Silent City",
+    "genre": "Drama",
+    "release_year": 2022,
+    "content_type": "movie",
+    "platform": "StreamInsight",
+    "device_type": "smart_tv",
+    "event_type": "play",
+    "watch_time_minutes": 24,
+    "rating": null,
+    "timestamp": "2026-05-18T19:40:00+00:00"
+  }
+]

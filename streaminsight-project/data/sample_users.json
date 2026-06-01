@@ -1,0 +1,32 @@
+[
+  {
+    "user_id": "U001",
+    "username": "anna_22",
+    "country": "Italy",
+    "subscription_type": "premium"
+  },
+  {
+    "user_id": "U002",
+    "username": "mark_streams",
+    "country": "Germany",
+    "subscription_type": "standard"
+  },
+  {
+    "user_id": "U003",
+    "username": "sofia_cinema",
+    "country": "Spain",
+    "subscription_type": "premium"
+  },
+  {
+    "user_id": "U004",
+    "username": "luca_tv",
+    "country": "Italy",
+    "subscription_type": "basic"
+  },
+  {
+    "user_id": "U005",
+    "username": "maria_films",
+    "country": "France",
+    "subscription_type": "standard"
+  }
+]

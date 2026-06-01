@@ -1,0 +1,37 @@
+[
+  {
+    "movie_id": "M001",
+    "title": "Silent City",
+    "genre": "Drama",
+    "release_year": 2022,
+    "content_type": "movie"
+  },
+  {
+    "movie_id": "M002",
+    "title": "Blue Signal",
+    "genre": "Sci-Fi",
+    "release_year": 2023,
+    "content_type": "series"
+  },
+  {
+    "movie_id": "M003",
+    "title": "The Last Frame",
+    "genre": "Thriller",
+    "release_year": 2021,
+    "content_type": "movie"
+  },
+  {
+    "movie_id": "M004",
+    "title": "Summer Archive",
+    "genre": "Comedy",
+    "release_year": 2024,
+    "content_type": "series"
+  },
+  {
+    "movie_id": "M005",
+    "title": "Glass Garden",
+    "genre": "Mystery",
+    "release_year": 2020,
+    "content_type": "movie"
+  }
+]
